@@ -30,3 +30,16 @@
                         width: 100%
                         height: 100%
                         mix-blend-mode: multiply
+.block
+    &-chapter
+        &--accent_background
+            background: none
+            .block-content
+                color: black
+                .chapter
+                    justify-content: center !important
+                    text-align: center
+                    .text
+                        @include media-breakpoint-up(desktop)
+                            width: 100% !important
+                    @include lead
