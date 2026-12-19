@@ -1,4 +1,7 @@
-theme: osuny
+theme:
+  - osuny
+  - osuny-plugin-centered-header
+  - osuny-plugin-centered-footer
 _merge: deep
 params:
   summary:
