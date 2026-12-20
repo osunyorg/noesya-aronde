@@ -40,6 +40,10 @@
                         width: 100% !important
                         @include lead
                         font-family: $font-alt
+                        a
+                            text-decoration-thickness: 0.5px
+                            &[target="_blank"]::after
+                                display: none
         &--accent_background
             background: none
             .block-content
