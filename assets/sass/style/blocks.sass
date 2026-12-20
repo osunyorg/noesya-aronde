@@ -1,0 +1,25 @@
+.block
+    &-chapter
+        &--alt_background
+            background: none
+            .block-content
+                .chapter
+                    .text
+                        width: 100% !important
+                        @include lead
+                        font-family: $font-alt
+                        a
+                            text-decoration-thickness: 0.5px
+                            &[target="_blank"]::after
+                                display: none
+        &--accent_background
+            background: none
+            .block-content
+                color: black
+                @include lead
+                @include media-breakpoint-up(desktop)
+                    .chapter
+                        justify-content: center !important
+                        text-align: center
+                        .text
+                            width: 100% !important
