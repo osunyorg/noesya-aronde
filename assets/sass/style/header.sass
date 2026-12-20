@@ -1,6 +1,7 @@
-#document-header
+header#document-header
     @include media-breakpoint-down(desktop)
         .primary-menu
+            padding-top: $spacing-4
             > .container
                 display: block !important
                 .logo
@@ -26,9 +27,9 @@
                 position: fixed
                 z-index: 1
                 width: 100%
-                height: 100vh !important
+                height: 200vh !important
                 margin: 0
-                top: 0
+                top: -50vh
                 left: 0
                 display: flex
                 align-items: center
@@ -47,6 +48,7 @@
         .nav-level-1
             li
                 a
+                    border: 1px solid $color-border
                     margin-right: $spacing-2
                     border-radius: 50px
                     padding-left: $spacing-3
@@ -55,3 +57,13 @@
                     &.active
                         color: $color-background-alt
                         background: $color-text
+html.has-menu-opened
+    header#document-header
+        @include media-breakpoint-down(desktop)
+            .logo
+                position: fixed
+                top: 48px
+                left: 50%
+                transform: translateX(-56px)
+                z-index: 2
+                filter: invert(1)
