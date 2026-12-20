@@ -23,25 +23,24 @@ header#document-header
                         color: $color-text
         .menu
             &.is-opened
-                background: $color-text
+                align-items: center
+                // https://www.edoardolunardi.dev/blog/safari-26-and-the-strange-case-of-fixed-overlays
+                background: rgba(0, 0, 0, 0.99)
+                display: flex
+                inset: 0
+                justify-content: center
+                margin: 0
+                max-height: none
                 position: fixed
                 z-index: 1
-                width: 100%
-                height: 200vh !important
-                margin: 0
-                top: -50vh
-                left: 0
-                display: flex
-                align-items: center
-                justify-content: center
-                max-height: none
             .nav-level-1
                 li
                     border-bottom: none
                     text-align: center
                     a
+                        @include h1
                         color: $color-background
-                        font-size: pxToRem(30)
+                        font-weight: normal
     @include media-breakpoint-up(desktop)
         .logo
             margin-top: $spacing-3
