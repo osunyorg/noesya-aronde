@@ -10,7 +10,7 @@ items:
   descendants_targets: []
   path: "/"
   file: content/fr/_index.html
-- title: Fonctionnalités
+- title: Fonctionnalités.
   slug: fonctionnalites
   target: "/fonctionnalites/"
   kind: page
@@ -19,7 +19,7 @@ items:
   descendants_targets: []
   path: "/pages/fonctionnalites"
   file: content/fr/pages/fonctionnalites/_index.html
-- title: Tarifs
+- title: Tarifs.
   slug: tarifs
   target: "/tarifs/"
   kind: page
@@ -28,7 +28,7 @@ items:
   descendants_targets: []
   path: "/pages/tarifs"
   file: content/fr/pages/tarifs/_index.html
-- title: À propos
+- title: À propos.
   slug: a-propos
   target: "/a-propos/"
   kind: page
