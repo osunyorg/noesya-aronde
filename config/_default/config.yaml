@@ -4,6 +4,8 @@ theme:
   - osuny-plugin-centered-footer
 _merge: deep
 params:
+  breadcrumb:
+    position: after-hero
   summary:
     position: hero
   search:

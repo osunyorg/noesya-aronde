@@ -1,0 +1,58 @@
+#document-header
+    @include media-breakpoint-down(desktop)
+        .primary-menu
+            > .container
+                display: block !important
+                .logo
+                    img
+                        margin: 0 auto
+                .header-button
+                    background: $color-text
+                    color: $color-background
+                    border-radius: 100px
+                    position: fixed
+                    padding-left: 20px
+                    padding-right: 20px
+                    bottom: 20px
+                    right: 20px
+                    transition: width 0.25s ease
+                    z-index: 2
+                    &[aria-expanded="true"]
+                        background: $color-background
+                        color: $color-text
+        .menu
+            &.is-opened
+                background: $color-text
+                position: fixed
+                z-index: 1
+                width: 100%
+                height: 100vh !important
+                margin: 0
+                top: 0
+                left: 0
+                display: flex
+                align-items: center
+                justify-content: center
+                max-height: none
+            .nav-level-1
+                li
+                    border-bottom: none
+                    text-align: center
+                    a
+                        color: $color-background
+                        font-size: pxToRem(30)
+    @include media-breakpoint-up(desktop)
+        .logo
+            margin-top: $spacing-3
+        .nav-level-1
+            li
+                a
+                    border: 1px solid $color-border
+                    margin-right: $spacing-2
+                    border-radius: 50px
+                    padding-left: $spacing-3
+                    padding-right: $spacing-3
+                    backdrop-filter: blur(5px)
+                    &.active
+                        color: $color-background-alt
+                        background: $color-text
