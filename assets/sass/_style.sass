@@ -32,6 +32,14 @@
                         mix-blend-mode: multiply
 .block
     &-chapter
+        &--alt_background
+            background: none
+            .block-content
+                .chapter
+                    .text
+                        width: 100% !important
+                        @include lead
+                        font-family: $font-alt
         &--accent_background
             background: none
             .block-content
