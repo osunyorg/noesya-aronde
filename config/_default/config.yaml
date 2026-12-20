@@ -5,7 +5,7 @@ theme:
 _merge: deep
 params:
   breadcrumb:
-    position: after-hero
+    position: none
   summary:
     position: hero
   search:
